@@ -1,0 +1,19 @@
+﻿CONTROL,RESULTADO
+Población sintética total correcta,True
+Identificadores sintéticos únicos,True
+Identificadores con prefijo artificial,True
+Pacientes F1 correctos,True
+Pacientes exclusivos F2 correctos,True
+Pacientes compartidos correctos,True
+Pacientes F2 correctos,True
+Nueve cortes disponibles,True
+Una fila por paciente y corte,True
+Registros F1 esperados,True
+Sin mediciones futuras en F1 base,True
+Correspondencia valor y fecha en F1,True
+Fechas QUERY dentro del histórico,True
+Sin duplicados paciente-variable-fecha en F2 base,True
+Valores numéricos dentro de rangos operativos,True
+Resultados de uroanálisis base correctos,True
+Trazabilidad de archivo y fila completa,True
+Conciliación de cobertura poblacional,True

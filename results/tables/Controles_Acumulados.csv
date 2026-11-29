@@ -1,0 +1,77 @@
+﻿CONTROL,RESULTADO,PASO
+Semilla fija configurada,True,Paso 1
+Nueve cortes mensuales,True,Paso 1
+Periodo analítico correcto,True,Paso 1
+Histórico QUERY anterior al periodo analítico,True,Paso 1
+Cantidad de pacientes F1 correcta,True,Paso 1
+Cantidad adicional exclusiva F2 correcta,True,Paso 1
+Tasas de defectos dentro del intervalo propuesto,True,Paso 1
+Rangos operativos coherentes,True,Paso 1
+Sin calibración institucional,True,Paso 1
+Diez casos de prueba definidos sin duplicidad,True,Paso 1
+Carpetas de salida disponibles,True,Paso 1
+Archivo de parámetros íntegro,True,Paso 1
+Población sintética total correcta,True,Paso 2
+Identificadores sintéticos únicos,True,Paso 2
+Identificadores con prefijo artificial,True,Paso 2
+Pacientes F1 correctos,True,Paso 2
+Pacientes exclusivos F2 correctos,True,Paso 2
+Pacientes compartidos correctos,True,Paso 2
+Pacientes F2 correctos,True,Paso 2
+Nueve cortes disponibles,True,Paso 2
+Una fila por paciente y corte,True,Paso 2
+Registros F1 esperados,True,Paso 2
+Sin mediciones futuras en F1 base,True,Paso 2
+Correspondencia valor y fecha en F1,True,Paso 2
+Fechas QUERY dentro del histórico,True,Paso 2
+Sin duplicados paciente-variable-fecha en F2 base,True,Paso 2
+Valores numéricos dentro de rangos operativos,True,Paso 2
+Resultados de uroanálisis base correctos,True,Paso 2
+Trazabilidad de archivo y fila completa,True,Paso 2
+Conciliación de cobertura poblacional,True,Paso 2
+Fuentes base conservan sus dimensiones,True,Paso 3
+Universo F1 conservado,True,Paso 3
+Universo F2 conservado,True,Paso 3
+Pacientes exclusivos F2 conservados,True,Paso 3
+Diez casos de prueba definidos,True,Paso 3
+Identificadores de casos distintos,True,Paso 3
+CP02 incorpora ocho ausencias iniciales,True,Paso 3
+CP56 incorpora una ausencia intermedia,True,Paso 3
+Conciliación de registros F1,True,Paso 3
+Defectos controlados registrados,True,Paso 3
+Trazabilidad de filas única en F2,True,Paso 3
+Resultados esperados definidos antes del ETL,True,Paso 3
+Universo principal de 1000 pacientes,True,Paso 4
+Sin pacientes exclusivos QUERY en consolidado,True,Paso 4
+Identificadores de ocurrencia únicos,True,Paso 4
+Una fila por paciente-variable-fecha,True,Paso 4
+Conciliaciones ETL sin diferencias,True,Paso 4
+Conflictos QUERY no seleccionados,True,Paso 4
+Conflictos pendientes sin valor seleccionado,True,Paso 4
+Mediciones resueltas con valor,True,Paso 4
+Sin fechas futuras en consolidado,True,Paso 4
+Sin fechas nulas en consolidado,True,Paso 4
+Trazabilidad completa de grupos,True,Paso 4
+Selección y pendientes concilian,True,Paso 4
+Histórico anterior a 2026 conservado,True,Paso 4
+Sin código especial RAC seleccionado,True,Paso 4
+Siete tablas dimensionales y de hechos,True,Paso 5
+Claves primarias únicas y completas,True,Paso 5
+Integridad referencial de relaciones obligatorias,True,Paso 5
+Fecha de disponibilidad referenciada cuando existe,True,Paso 5
+Granularidad única hecho medición,True,Paso 5
+Granularidad única hecho paciente corte,True,Paso 5
+Conciliaciones dimensionales sin diferencias,True,Paso 5
+Conciliaciones KPI principales aprobadas,True,Paso 5
+Sin incorporación anterior al primer corte,True,Paso 5
+Ausencia en corte sin diagnóstico imputado,True,Paso 5
+Numeradores no superiores a denominadores,True,Paso 5
+KPI porcentuales dentro de 0 a 100,True,Paso 5
+Diez casos ejecutados,True,Paso 6
+Casos ejecutados coinciden con oráculo,True,Paso 6
+Resultados experimentales registrados,True,Paso 6
+Indicador E5a dentro de rango,True,Paso 6
+Cobertura experimental dentro de rango,True,Paso 6
+Controles anteriores aprobados,True,Paso 6
+Conciliaciones anteriores aprobadas,True,Paso 6
+Diccionario sin variables duplicadas,True,Paso 6

@@ -1,0 +1,68 @@
+{
+    "calibracion_datos_institucionales": false,
+    "casos_prueba_iniciales": [
+        "CP01",
+        "CP02",
+        "CP06",
+        "CP07",
+        "CP08",
+        "CP09",
+        "CP10",
+        "CP11",
+        "CP56",
+        "CP57"
+    ],
+    "categorias_diagnostico_erc": [
+        0,
+        1,
+        2,
+        3
+    ],
+    "categorias_uroanalisis": [
+        "0",
+        "1",
+        "CONTAMINADA",
+        "SIN_INFORMACION"
+    ],
+    "codigos_especiales": {
+        "RAC": [
+            999
+        ]
+    },
+    "edad_minima_poblacion_estudio": 18,
+    "fin_periodo_analitico": "2026-09-30",
+    "inicio_historico_query": "2025-07-01",
+    "inicio_periodo_analitico": "2026-01-01",
+    "pacientes_fuente_1": 1000,
+    "proporcion_adicional_exclusivos_fuente_2": 0.05,
+    "rangos_operativos": {
+        "CREATININA": {
+            "max": 30,
+            "min": 0.01
+        },
+        "PESO": {
+            "max": 250,
+            "min": 25
+        },
+        "RAC": {
+            "max": 12000,
+            "min": 0.01
+        },
+        "TALLA": {
+            "max": 220,
+            "min": 100
+        }
+    },
+    "semilla": 42,
+    "tasas_defectos": {
+        "conflictos_internos": 0.01,
+        "discordancias_entre_fuentes": 0.02,
+        "duplicados_identicos": 0.03,
+        "fechas_nulas": 0.01,
+        "fechas_posteriores_corte": 0.01,
+        "valores_fuera_rango": 0.02,
+        "valores_nulos": 0.02
+    },
+    "tipo_datos": "SINTETICOS",
+    "version": "0.2"
+}

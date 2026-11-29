@@ -1,0 +1,42 @@
+{
+    "CREATININA": {
+        "centro": 1.2,
+        "decimales": 2,
+        "dispersion": 0.5,
+        "distribucion": "normal",
+        "max": 8.0,
+        "mediciones_max": 5,
+        "mediciones_min": 1,
+        "min": 0.2
+    },
+    "PESO": {
+        "centro": 70,
+        "decimales": 1,
+        "dispersion": 15,
+        "distribucion": "normal",
+        "max": 180,
+        "mediciones_max": 8,
+        "mediciones_min": 2,
+        "min": 30
+    },
+    "RAC": {
+        "centro": 3.0,
+        "decimales": 2,
+        "dispersion": 1.2,
+        "distribucion": "lognormal",
+        "max": 5000,
+        "mediciones_max": 4,
+        "mediciones_min": 1,
+        "min": 0.1
+    },
+    "TALLA": {
+        "centro": 165,
+        "decimales": 1,
+        "dispersion": 10,
+        "distribucion": "normal",
+        "max": 210,
+        "mediciones_max": 8,
+        "mediciones_min": 2,
+        "min": 120
+    }
+}

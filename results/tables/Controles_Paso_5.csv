@@ -1,0 +1,13 @@
+﻿CONTROL,RESULTADO
+Siete tablas dimensionales y de hechos,True
+Claves primarias únicas y completas,True
+Integridad referencial de relaciones obligatorias,True
+Fecha de disponibilidad referenciada cuando existe,True
+Granularidad única hecho medición,True
+Granularidad única hecho paciente corte,True
+Conciliaciones dimensionales sin diferencias,True
+Conciliaciones KPI principales aprobadas,True
+Sin incorporación anterior al primer corte,True
+Ausencia en corte sin diagnóstico imputado,True
+Numeradores no superiores a denominadores,True
+KPI porcentuales dentro de 0 a 100,True

@@ -1,0 +1,35 @@
+﻿VARIABLE,FORMULA_REGLA,JUSTIFICACION
+CORTE_INCORPORACION,min(FECHA_CORTE) por paciente F1,Delimitar incorporación temporal al universo
+EN_UNIVERSO,ID presente al menos una vez en F1,Excluir pacientes exclusivos QUERY
+FECHA_ESTANDARIZADA,Conversión de FECHA_ORIGINAL a datetime,Homogeneizar fechas clínicas
+VALOR_NUMERICO,Conversión numérica de VALOR_ORIGINAL,Evaluar rangos y valores convertibles
+RESULTADO_URO_FINAL,Normalización de RESULTADO_TEXTO,Homogeneizar resultados categóricos
+VALOR_PRESENTE,Valor numérico disponible o uro informado,Evaluar completitud técnica
+FECHA_VALIDA,FECHA_ESTANDARIZADA no nula,Evaluar disponibilidad de fecha convertible
+FECHA_POSTERIOR_CORTE,Fecha clínica mayor a disponibilidad o fin del periodo,Evitar uso de mediciones futuras
+EN_PERIODO_2026,Fecha clínica entre 2026-01-01 y 2026-09-30,Diferenciar histórico y periodo analítico
+RANGO_VALIDO,Valor dentro de rango operativo o categoría válida,Evaluar calidad de mediciones
+REVISION_ESPECIAL,RAC igual a 999 o uro contaminado,Identificar resultados de tratamiento especial
+MEDICION_VALIDA,"Valor y fecha válidos, rango válido, sin futuro ni especial",Determinar validez técnica previa a selección
+MEDICION_VALIDA_2026,Validez técnica y pertenencia al periodo 2026,Identificar mediciones utilizables técnicamente
+ESTADO_CALIDAD_OCURRENCIA,Clasificación secuencial de reglas de calidad,Identificar motivo principal de revisión
+CONFLICTO_F1,Más de un valor válido distinto en F1 por grupo,Identificar conflicto interno F1
+CONFLICTO_F2,Más de un valor válido distinto en F2 por grupo,Identificar conflicto interno QUERY
+CONFLICTO_INTERNO,CONFLICTO_F1 o CONFLICTO_F2,Conservar evidencia de conflictos internos
+DIFERENCIA_ENTRE_FUENTES,Conjuntos válidos no vacíos y distintos entre fuentes,Identificar discordancias
+ALERTA_CALIDAD,Existencia de ocurrencias técnicamente inválidas,Conservar alertas de calidad
+ALERTA,ALERTA_CALIDAD o CONFLICTO_INTERNO,Identificar grupos que requieren revisión
+VALOR_SELECCIONADO,Resultado de reglas de validez y prioridad,Seleccionar medición representativa
+FUENTE_REPRESENTATIVA,Fuente del valor seleccionado,Identificar procedencia representativa
+ESTADO_SELECCION,Resultado de resolución del grupo,Diferenciar resueltos y pendientes
+ESTADO_ANALITICO,Estado de selección y periodo clínico,Clasificar utilidad técnica de grupos
+N_OCURRENCIAS,Conteo de registros originales del grupo,Conciliar consolidación
+FECHA_DISPONIBILIDAD_SELECCION,Mínima disponibilidad del valor y fuente seleccionados,Conservar referencia temporal
+FUENTES_ORIGEN,Fuentes distintas concatenadas,Conservar procedencia
+ARCHIVOS_ORIGEN,Archivos distintos concatenados,Conservar trazabilidad documental
+FILAS_ORIGEN,Concatenación de archivo y fila,Identificar registros originales
+IDS_OCURRENCIAS,Identificadores de ocurrencias concatenados,Vincular grupos con registros longitudinales
+PRESENTE_EN_CORTE,Existencia de registro F1 para paciente y corte,Diferenciar presencia y ausencia
+ESTADO_OBSERVACION,Presente o sin registro en corte,Evitar inferir retiro por ausencia
+VALOR_NUMERICO_SELECCIONADO,Valor seleccionado para variables numéricas,Separar medidas numéricas
+RESULTADO_URO_SELECCIONADO,Valor seleccionado para uroanálisis,Separar resultados categóricos

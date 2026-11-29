@@ -1,0 +1,15 @@
+﻿CONTROL,RESULTADO
+Universo principal de 1000 pacientes,True
+Sin pacientes exclusivos QUERY en consolidado,True
+Identificadores de ocurrencia únicos,True
+Una fila por paciente-variable-fecha,True
+Conciliaciones ETL sin diferencias,True
+Conflictos QUERY no seleccionados,True
+Conflictos pendientes sin valor seleccionado,True
+Mediciones resueltas con valor,True
+Sin fechas futuras en consolidado,True
+Sin fechas nulas en consolidado,True
+Trazabilidad completa de grupos,True
+Selección y pendientes concilian,True
+Histórico anterior a 2026 conservado,True
+Sin código especial RAC seleccionado,True

@@ -1,0 +1,6 @@
+﻿PASO,PROCESO,SEGUNDOS
+Paso 2,Generación sintética,5.014357555999993
+Paso 3,Defectos y escenarios,2.730530751999993
+Paso 4,ETL y selección,61.20147215399999
+Paso 5,Modelo dimensional y KPI,0.7356838599999946
+Paso 6,Validación experimental,0.05493744499995046

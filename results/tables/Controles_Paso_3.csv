@@ -1,0 +1,13 @@
+﻿CONTROL,RESULTADO
+Fuentes base conservan sus dimensiones,True
+Universo F1 conservado,True
+Universo F2 conservado,True
+Pacientes exclusivos F2 conservados,True
+Diez casos de prueba definidos,True
+Identificadores de casos distintos,True
+CP02 incorpora ocho ausencias iniciales,True
+CP56 incorpora una ausencia intermedia,True
+Conciliación de registros F1,True
+Defectos controlados registrados,True
+Trazabilidad de filas única en F2,True
+Resultados esperados definidos antes del ETL,True
