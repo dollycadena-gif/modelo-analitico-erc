@@ -221,3 +221,42 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PROYECTO ERC - Protección preventiva de información institucional
+
+# Datos institucionales y confidenciales
+datos_institucionales/
+datos_reales/
+data/institucional/
+data/real/
+confidencial/
+Evidencias_ACA2/
+
+# Archivos de fuentes institucionales
+*.xlsx
+*.xls
+*.xlsm
+*.parquet
+*.sav
+*.db
+*.sqlite
+
+# Notebooks de procesamiento institucional
+01_*.ipynb
+02_*.ipynb
+03_*.ipynb
+
+# Credenciales y configuración local
+.env
+.env.*
+credentials.json
+secrets.json
+
+# Resultados locales de nuevas ejecuciones
+ACA2_Flujo_Sintetico/
+
+# Archivos comprimidos y temporales
+*.zip
+*.rar
+*.7z
+*.tmp
